@@ -132,7 +132,7 @@ void AskInput(blindness::RGB& inputtype)
 	}
 }
 
-void ReturnColors()
+void ReturnColors() //DEFINITION: Returns the 
 {
 	if (GetBlindType().TYPES.empty())
 	{
@@ -154,7 +154,7 @@ void ReturnColors()
 	return;
 }
 
-TypeReturn GetBlindType()
+TypeReturn GetBlindType() //DEFINITION: Gets the type of Color Blindness that the player may have
 {
 	TypeReturn tempreturn;
 	if (colors.at(0) == "Red" || colors.at(1) == "Red" || colors.at(0) == "Pink" || colors.at(1) == "Pink")
@@ -175,7 +175,7 @@ TypeReturn GetBlindType()
 	return tempreturn;
 }
 
-string GetEnumName(BlindnessType typeinput)
+string GetEnumName(BlindnessType typeinput) //DEFINITION: Returns the name of Blindness Enum inputed
 {
 	switch (typeinput)
 	{
