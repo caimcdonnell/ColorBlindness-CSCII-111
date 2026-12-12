@@ -26,10 +26,14 @@ void ReturnColors();
 string CheckColor(int red, int green, int blue);
 TypeReturn GetBlindType();
 string GetEnumName(BlindnessType typeinput);
+void RunOutputFilePrint();
 blindness blindnessclass;
 
 blindness::RGB clr;
 blindness::RGB clr2;
+
+blindness::RGB output1;
+blindness::RGB output2;
 
 int checkamt = 0;
 vector<string> colors;
@@ -125,10 +129,16 @@ void AskInput(blindness::RGB& inputtype)
 	if (checkamt < 2)
 	{
 		AskInput(clr2);
+		output2.RED == inputtype.RED;
+		output2.GREEN == inputtype.GREEN;
+		output2.BLUE == inputtype.BLUE;
 	}
 	else
 	{
 		ReturnColors();
+		output1.RED == inputtype.RED;
+		output1.GREEN == inputtype.GREEN;
+		output1.BLUE == inputtype.BLUE;
 	}
 }
 
@@ -151,6 +161,7 @@ void ReturnColors() //DEFINITION: Returns the
 	{
 		cout << numout << " ";
 	}
+	RunOutputFilePrint();
 	return;
 }
 
@@ -195,4 +206,15 @@ string GetEnumName(BlindnessType typeinput) //DEFINITION: Returns the name of Bl
 			return "Default";
 			break;
 	}
+}
+
+void RunOutputFilePrint()
+{
+	ofstream WriteFile("coloroutput.txt");
+	if (!WriteFile.is_open())
+	{
+		return;
+	}
+	WriteFile << "Color 1: " << CheckColor(output1.RED, output1.GREEN, output1.BLUE) << "\n";
+	WriteFile << "Color 1: " << CheckColor(output2.RED, output2.GREEN, output2.BLUE) << "\n";
 }
