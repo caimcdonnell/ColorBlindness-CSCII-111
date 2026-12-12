@@ -21,14 +21,13 @@ struct TypeReturn
 	vector<int> DIFF;
 };
 
-string CheckColor(int red, int green, int blue);
 bool CheckWhite();
 bool CheckBlack();
-int ClampInt(int base, int min, int max);
 void AskInput(blindness::RGB& input);
 void ReturnColors();
 TypeReturn GetBlindType();
 string GetEnumName(BlindnessType typeinput);
+blindness blindnessclass;
 
 blindness::RGB clr;
 blindness::RGB clr2;
@@ -40,46 +39,6 @@ int main()
 {
 	AskInput(clr);
 	return 0;
-}
-
-string CheckColor(int red, int green, int blue)
-{
-	if ((red - green) > 50 && (red - blue) > 50 && !CheckBlack() && !CheckWhite())
-	{
-		return "Red";
-	}
-	else if ((green - red) > 50 && (green - blue) > 50 && !CheckBlack() && !CheckWhite())
-	{
-		return "Green";
-	}
-	else if ((blue - red) > 50 && (blue - green) > 50 && !CheckBlack() && !CheckWhite())
-	{
-		return "Blue";
-	}
-	else if ((red - green) < 50 && (red - blue) > 50 && !CheckBlack() && !CheckWhite())
-	{
-		return "Yellow";
-	}
-	else if ((green - red) > 50 && (green - blue) < 50 && !CheckBlack() && !CheckWhite())
-	{
-		return "Cyan";
-	}
-	else if ((blue - red) < 50 && (blue - green) > 50 && !CheckBlack() && !CheckWhite())
-	{
-		return "Pink";
-	}
-	else if (CheckBlack())
-	{
-		return "Black";
-	}
-	else if (CheckWhite())
-	{
-		return "White";
-	}
-	else
-	{
-		return "White";
-	}
 }
 
 bool CheckWhite()
@@ -106,22 +65,6 @@ bool CheckBlack()
 	}
 }
 
-int ClampInt(int base, int min, int max)
-{
-	if (base > max)
-	{
-		return max;
-	}
-	else if (base < min)
-	{
-		return min;
-	}
-	else
-	{
-		return base;
-	}
-}
-
 void AskInput(blindness::RGB& inputtype)
 {
 	if (checkamt == 1)
@@ -133,12 +76,12 @@ void AskInput(blindness::RGB& inputtype)
 		cout << "Please input your 1st color code in RGB!\n";
 	}
 	cin >> inputtype.RED >> inputtype.GREEN >> inputtype.BLUE;
-	inputtype.RED = ClampInt(inputtype.RED, 0, 255);
-	inputtype.GREEN = ClampInt(inputtype.GREEN, 0, 255);
-	inputtype.BLUE = ClampInt(inputtype.BLUE, 0, 255);
+	inputtype.RED = blindnessclass.ClampInt(inputtype.RED, 0, 255);
+	inputtype.GREEN = blindnessclass.ClampInt(inputtype.GREEN, 0, 255);
+	inputtype.BLUE = blindnessclass.ClampInt(inputtype.BLUE, 0, 255);
 	cout << "RED: " << inputtype.RED << " GREEN: " << inputtype.GREEN << " BLUE: " << inputtype.BLUE << endl;
-	cout << "Your Color is " << CheckColor(inputtype.RED, inputtype.GREEN, inputtype.BLUE) << "!\n";
-	colors.push_back(CheckColor(inputtype.RED, inputtype.GREEN, inputtype.BLUE));
+	cout << "Your Color is " << blindnessclass.CheckColor(inputtype.RED, inputtype.GREEN, inputtype.BLUE) << "!\n";
+	colors.push_back(blindnessclass.CheckColor(inputtype.RED, inputtype.GREEN, inputtype.BLUE));
 	checkamt++;
 	if (checkamt < 2)
 	{
