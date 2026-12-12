@@ -1,14 +1,11 @@
+#include "blindness.h"
 #include <iostream>
 #include <vector>
 #include <string>
+#include <fstream>
 using namespace std;
 
-struct RGB
-{
-	int RED;
-	int GREEN;
-	int BLUE;
-};
+
 
 enum class BlindnessType
 {
@@ -28,13 +25,13 @@ string CheckColor(int red, int green, int blue);
 bool CheckWhite();
 bool CheckBlack();
 int ClampInt(int base, int min, int max);
-void AskInput(RGB& input);
+void AskInput(blindness::RGB& input);
 void ReturnColors();
 TypeReturn GetBlindType();
 string GetEnumName(BlindnessType typeinput);
 
-RGB clr;
-RGB clr2;
+blindness::RGB clr;
+blindness::RGB clr2;
 
 int checkamt = 0;
 vector<string> colors;
@@ -125,7 +122,7 @@ int ClampInt(int base, int min, int max)
 	}
 }
 
-void AskInput(RGB& inputtype)
+void AskInput(blindness::RGB& inputtype)
 {
 	if (checkamt == 1)
 	{
