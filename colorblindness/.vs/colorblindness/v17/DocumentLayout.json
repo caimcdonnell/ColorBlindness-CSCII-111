@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cmcdonnell1\\Downloads\\ColorBlindness-CSCII-111\\colorblindness\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{804E11F0-128E-4833-8ED2-1C891EDD6D59}|colorblindness.vcxproj|C:\\Users\\cmcdonnell1\\Downloads\\ColorBlindness-CSCII-111\\colorblindness\\colorblindness.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{804E11F0-128E-4833-8ED2-1C891EDD6D59}|colorblindness.vcxproj|solutionrelative:colorblindness.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804E11F0-128E-4833-8ED2-1C891EDD6D59}|colorblindness.vcxproj|C:\\USERS\\CMCDONNELL1\\DOWNLOADS\\COLORBLINDNESS-CSCII-111\\COLORBLINDNESS\\BLINDNESS.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{804E11F0-128E-4833-8ED2-1C891EDD6D59}|colorblindness.vcxproj|solutionrelative:BLINDNESS.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{804E11F0-128E-4833-8ED2-1C891EDD6D59}|colorblindness.vcxproj|C:\\Users\\cmcdonnell1\\Downloads\\ColorBlindness-CSCII-111\\colorblindness\\blindness.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{804E11F0-128E-4833-8ED2-1C891EDD6D59}|colorblindness.vcxproj|solutionrelative:blindness.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "blindness.h",
+              "DocumentMoniker": "C:\\Users\\cmcdonnell1\\Downloads\\ColorBlindness-CSCII-111\\colorblindness\\blindness.h",
+              "RelativeDocumentMoniker": "blindness.h",
+              "ToolTip": "C:\\Users\\cmcdonnell1\\Downloads\\ColorBlindness-CSCII-111\\colorblindness\\blindness.h",
+              "RelativeToolTip": "blindness.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-12T02:13:31.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "blindness.cpp",
+              "DocumentMoniker": "C:\\Users\\cmcdonnell1\\Downloads\\ColorBlindness-CSCII-111\\colorblindness\\blindness.cpp",
+              "RelativeDocumentMoniker": "blindness.cpp",
+              "ToolTip": "C:\\Users\\cmcdonnell1\\Downloads\\ColorBlindness-CSCII-111\\colorblindness\\blindness.cpp",
+              "RelativeToolTip": "blindness.cpp",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-12T02:12:05.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "colorblindness.cpp",
+              "DocumentMoniker": "C:\\Users\\cmcdonnell1\\Downloads\\ColorBlindness-CSCII-111\\colorblindness\\colorblindness.cpp",
+              "RelativeDocumentMoniker": "colorblindness.cpp",
+              "ToolTip": "C:\\Users\\cmcdonnell1\\Downloads\\ColorBlindness-CSCII-111\\colorblindness\\colorblindness.cpp",
+              "RelativeToolTip": "colorblindness.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-12T02:11:58.939Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
