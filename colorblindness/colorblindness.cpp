@@ -27,7 +27,7 @@ string CheckColor(int red, int green, int blue);
 TypeReturn GetBlindType();
 string GetEnumName(BlindnessType typeinput);
 void RunOutputFilePrint();
-blindness blindnessclass;
+blindness blindnessclass(false);
 
 blindness::RGB clr;
 blindness::RGB clr2;
@@ -40,11 +40,12 @@ vector<string> colors;
 
 int main()
 {
+	blindnessclass.AskIfWrite();
 	AskInput(clr);
 	return 0;
 }
 
-string CheckColor(int red, int green, int blue)
+string CheckColor(int red, int green, int blue) // this function checks the difference between colors, I decided to pick 50 
 {
 	if ((red - green) > 50 && (red - blue) > 50 && !CheckBlack() && !CheckWhite())
 	{
@@ -84,7 +85,7 @@ string CheckColor(int red, int green, int blue)
 	}
 }
 
-bool CheckWhite()
+bool CheckWhite() // if all of the rgb values are high than 224, they appear mostly white as figured out during testing, so this returns white as the color
 {
 	if (clr.RED >= 224 && clr.GREEN >= 224 && clr.BLUE >= 224)
 	{
@@ -96,9 +97,9 @@ bool CheckWhite()
 	}
 }
 
-bool CheckBlack()
+bool CheckBlack() // if all of the rgb values are lower than 32, they appear mostly black as figured out during testing, so this returns them as black
 {
-	if (clr.RED <= 32 && clr.GREEN <= 32 && clr.BLUE <= 32)
+	if (clr.RED <= 32 && clr.GREEN <= 32 && clr.BLUE <= 32) 
 	{
 		return true;
 	}
@@ -210,11 +211,18 @@ string GetEnumName(BlindnessType typeinput) //DEFINITION: Returns the name of Bl
 
 void RunOutputFilePrint()
 {
-	ofstream WriteFile("coloroutput.txt");
-	if (!WriteFile.is_open())
+	if (blindnessclass.GetCanWrite())
 	{
-		return;
+		ofstream WriteFile("coloroutput.txt");
+		if (!WriteFile.is_open())
+		{
+			return;
+		}
+		WriteFile << "Color 1: " << CheckColor(output1.RED, output1.GREEN, output1.BLUE) << "\n";
+		WriteFile << "Color 1: " << CheckColor(output2.RED, output2.GREEN, output2.BLUE) << "\n";
 	}
-	WriteFile << "Color 1: " << CheckColor(output1.RED, output1.GREEN, output1.BLUE) << "\n";
-	WriteFile << "Color 1: " << CheckColor(output2.RED, output2.GREEN, output2.BLUE) << "\n";
+	else
+	{
+
+	}
 }

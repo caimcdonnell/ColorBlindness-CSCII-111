@@ -1,10 +1,9 @@
-﻿  blindness.cpp
-  colorblindness.cpp
-C:\Users\cmcdonnell1\Downloads\ColorBlindness-CSCII-111\colorblindness\colorblindness.cpp(132,16): warning C4553: '==': result of expression not used; did you intend '='?
+﻿  colorblindness.cpp
 C:\Users\cmcdonnell1\Downloads\ColorBlindness-CSCII-111\colorblindness\colorblindness.cpp(133,15): warning C4553: '==': result of expression not used; did you intend '='?
 C:\Users\cmcdonnell1\Downloads\ColorBlindness-CSCII-111\colorblindness\colorblindness.cpp(134,17): warning C4553: '==': result of expression not used; did you intend '='?
-C:\Users\cmcdonnell1\Downloads\ColorBlindness-CSCII-111\colorblindness\colorblindness.cpp(139,16): warning C4553: '==': result of expression not used; did you intend '='?
+C:\Users\cmcdonnell1\Downloads\ColorBlindness-CSCII-111\colorblindness\colorblindness.cpp(135,16): warning C4553: '==': result of expression not used; did you intend '='?
 C:\Users\cmcdonnell1\Downloads\ColorBlindness-CSCII-111\colorblindness\colorblindness.cpp(140,15): warning C4553: '==': result of expression not used; did you intend '='?
 C:\Users\cmcdonnell1\Downloads\ColorBlindness-CSCII-111\colorblindness\colorblindness.cpp(141,17): warning C4553: '==': result of expression not used; did you intend '='?
-  Generating Code...
+C:\Users\cmcdonnell1\Downloads\ColorBlindness-CSCII-111\colorblindness\colorblindness.cpp(142,16): warning C4553: '==': result of expression not used; did you intend '='?
+  LINK : C:\Users\cmcdonnell1\Downloads\ColorBlindness-CSCII-111\colorblindness\x64\Debug\colorblindness.exe not found or not built by the last incremental link; performing full link
   colorblindness.vcxproj -> C:\Users\cmcdonnell1\Downloads\ColorBlindness-CSCII-111\colorblindness\x64\Debug\colorblindness.exe
