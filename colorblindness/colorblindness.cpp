@@ -143,7 +143,7 @@ void AskInput(blindness::RGB& inputtype)
 	}
 }
 
-void ReturnColors() //DEFINITION: Returns the 
+void ReturnColors() //DEFINITION: Returns the enum types based on the colors provided
 {
 	if (GetBlindType().TYPES.empty())
 	{
